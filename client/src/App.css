@@ -1,0 +1,165 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  background-color: #f0f2f5;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.8em;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+  margin-top: 0;
+}
+
+.auth-box {
+  background-color: #f8f9fa;
+  padding: 25px 20px;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  margin-bottom: 25px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.auth-box h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #495057;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 15px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+button {
+  cursor: pointer;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: none;
+  box-sizing: border-box;
+}
+
+.primary-button {
+  background-color: #007bff;
+  color: white;
+}
+
+.primary-button:hover {
+  background-color: #0056b3;
+}
+
+.auth-box > button:not(.primary-button) {
+  width: 100%;
+  max-width: 320px;
+  background-color: white;
+  color: #007bff;
+  border: 1px solid #007bff;
+  margin-top: 5px;
+}
+
+.auth-box > button:not(.primary-button):hover {
+  background-color: #eaf4ff;
+}
+
+.tree-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tree-node {
+  border: 1px solid #dee2e6;
+  padding: 15px;
+  border-radius: 8px;
+  background: white;
+  text-align: left;
+}
+
+.tree-children {
+  margin-left: 20px;
+  padding-left: 15px;
+  border-left: 2px solid #e9ecef;
+  margin-top: 15px;
+}
+
+.meta {
+  font-size: 0.8em;
+  color: #868e96;
+  margin-bottom: 6px;
+}
+
+.value {
+  font-size: 1.1em;
+  color: #212529;
+  font-weight: 500;
+}
+
+.calculation-result {
+  color: #28a745;
+  font-weight: 700;
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+.actions button {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
